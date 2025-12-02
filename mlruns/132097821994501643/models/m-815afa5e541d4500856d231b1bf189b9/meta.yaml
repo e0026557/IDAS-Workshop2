@@ -1,0 +1,10 @@
+artifact_location: file:///workspaces/IDAS-Workshop2/mlruns/132097821994501643/models/m-815afa5e541d4500856d231b1bf189b9/artifacts
+creation_timestamp: 1764652022497
+experiment_id: '132097821994501643'
+last_updated_timestamp: 1764652026580
+model_id: m-815afa5e541d4500856d231b1bf189b9
+model_type: null
+name: employee_attrition_prediction_model
+source_run_id: b9819fd2cc04465bb999eac7d076c913
+status: 2
+status_message: null
